@@ -1,78 +1,81 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" width="1000" height="280" role="img" aria-labelledby="title">
   <title id="title">Just some stuff I think of</title>
   <defs>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M24 0H0V24" fill="none" stroke="#D9D1E3" stroke-width="1"/>
-    </pattern>
-    <linearGradient id="case" x2="1" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#A394F7"/>
-      <stop offset="1" stop-color="#7360C2"/>
+    <linearGradient id="cabinet" x2="0" y2="1">
+      <stop stop-color="#F1F1F1"/>
+      <stop offset=".56" stop-color="#C8C8C8"/>
+      <stop offset="1" stop-color="#999999"/>
     </linearGradient>
-    <linearGradient id="glass" x2="0" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#312B47"/>
-      <stop offset="1" stop-color="#211E2D"/>
-    </linearGradient>
-    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
-      <path d="M0 0h4" stroke="#F2EAFD" stroke-opacity=".1"/>
+    <radialGradient id="glass" cx=".46" cy=".4" r=".75">
+      <stop stop-color="#303030"/>
+      <stop offset="1" stop-color="#0D0D0D"/>
+    </radialGradient>
+    <radialGradient id="light">
+      <stop stop-color="#383838"/>
+      <stop offset="1" stop-color="#101010"/>
+    </radialGradient>
+    <pattern id="scans" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M0 3.5h4" stroke="#FFFFFF" stroke-opacity=".085"/>
     </pattern>
-    <clipPath id="frame">
-      <rect x="1" y="1" width="998" height="278" rx="21"/>
+    <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r=".65" fill="#A8A8A8" opacity=".32"/>
+    </pattern>
+    <clipPath id="banner">
+      <rect x="1" y="1" width="998" height="278" rx="13"/>
     </clipPath>
     <clipPath id="screen">
-      <rect x="652" y="87" width="196" height="119" rx="21"/>
+      <path d="M665 94q57-8 161 0q14 1 16 16q3 25 0 60q-1 14-16 16q-82 5-161 0q-15-1-16-16q-4-34 0-60q2-15 16-16Z"/>
     </clipPath>
   </defs>
 
-  <rect x="1" y="1" width="998" height="278" rx="21" fill="#F7F1ED"/>
-  <g clip-path="url(#frame)">
-    <rect x="592" width="408" height="280" fill="#EAE1F2"/>
-    <rect x="592" width="408" height="280" fill="url(#grid)"/>
-    <path d="M592 0v280" stroke="#C9BED5"/>
-    <path d="M592 66h29l21-21h36m208 220h29l19-19h66" fill="none" stroke="#B6AAC9" stroke-width="1.5"/>
-    <g fill="#EAE1F2" stroke="#A795BF" stroke-width="1.5">
-      <circle cx="678" cy="45" r="4"/>
-      <circle cx="886" cy="265" r="4"/>
-    </g>
+  <rect x="1" y="1" width="998" height="278" rx="13" fill="#101010"/>
+  <g clip-path="url(#banner)">
+    <ellipse cx="788" cy="144" rx="234" ry="161" fill="url(#light)"/>
+    <path d="M589 1h411v278H589z" fill="url(#dots)"/>
+    <path d="M579 235h378" stroke="#393939"/>
+    <ellipse cx="789" cy="237" rx="156" ry="13" fill="#080808" opacity=".68"/>
   </g>
-  <rect x="1" y="1" width="998" height="278" rx="21" fill="none" stroke="#C9BED5" stroke-width="2"/>
+  <rect x="1" y="1" width="998" height="278" rx="13" fill="none" stroke="#454545" stroke-width="2"/>
 
-  <g transform="translate(53 45)">
-    <rect width="144" height="28" rx="14" fill="#DDF98A" stroke="#302742"/>
-    <circle cx="17" cy="14" r="4" fill="#302742"/>
-    <text x="30" y="19" fill="#302742" font-family="monospace" font-size="13" font-weight="700" letter-spacing="1.6">ZEESHAN.IO</text>
-  </g>
-  <text x="51" y="142" fill="#201A2D" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700" letter-spacing="-3">
-    <tspan x="51">just some stuff</tspan>
-    <tspan x="51" dy="67">i think of<tspan fill="#7454BF">.</tspan></tspan>
+  <path d="M57 54h19" stroke="#F4F4F4" stroke-width="2"/>
+  <text x="88" y="59" fill="#C5C5C5" font-family="monospace" font-size="15" font-weight="700" letter-spacing="2">ZEESHAN.IO</text>
+  <text x="54" y="136" fill="#FAFAFA" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700" letter-spacing="-2.6">
+    <tspan x="54">just some stuff</tspan>
+    <tspan x="54" dy="68">i think of.</tspan>
   </text>
-  <g transform="translate(54 234)">
-    <path d="M0 0h31M37 0h12M55 0h6" fill="none" stroke="#7454BF" stroke-width="3" stroke-linecap="round"/>
-  </g>
 
   <g stroke-linejoin="round">
-    <ellipse cx="790" cy="241" rx="161" ry="10" fill="#A899BF" opacity=".27"/>
-    <path d="m653 224-6 15h23l6-15m207 0 5 15h23l-7-15" fill="#372D4A" stroke="#282036" stroke-width="2"/>
-    <path d="m773 71-31-27m31 27 32-43" stroke="#352D48" stroke-width="4" stroke-linecap="round"/>
-    <circle cx="742" cy="44" r="4.5" fill="#A394F7" stroke="#352D48" stroke-width="2"/>
-    <circle cx="805" cy="28" r="4.5" fill="#A394F7" stroke="#352D48" stroke-width="2"/>
-    <rect x="633" y="74" width="302" height="156" rx="24" fill="#3F3356" stroke="#282036" stroke-width="2.5"/>
-    <rect x="628" y="69" width="297" height="154" rx="23" fill="url(#case)" stroke="#282036" stroke-width="2.5"/>
-    <rect x="644" y="80" width="213" height="133" rx="27" fill="#2B243E" stroke="#C4B6FA" stroke-width="1.5"/>
-    <rect x="652" y="87" width="196" height="119" rx="21" fill="url(#glass)"/>
+    <!-- The folded metal handle and the angled top and side of the cabinet. -->
+    <path d="M708 73V46q0-12 12-12h91q13 0 13 12v28h-13V49q0-4-4-4h-82q-4 0-4 4v24Z" fill="#838383" stroke="#111111" stroke-width="3"/>
+    <path d="M710 56v-8q0-11 11-11h88q10 0 12 8" fill="none" stroke="#E9E9E9" stroke-width="1.5"/>
+    <path d="M728 45h75" stroke="#E1E1E1" stroke-width="5" stroke-linecap="round"/>
+    <path d="M645 82l52-23h191q15 0 25 12l23 20v101q0 12-10 19l-66 20-4-154Z" fill="#757575" stroke="#090909" stroke-width="3"/>
+    <path d="M646 82l52-23h190q15 0 25 12l22 20-68-9Z" fill="#DADADA" stroke="#272727" stroke-width="1.5"/>
+    <path d="M878 98l55-7v99q0 11-9 17l-47 16Z" fill="#626262" stroke="#292929" stroke-width="1.5"/>
+    <path d="M891 111l29-5m-29 12 29-5m-29 12 29-5m-29 12 29-5m-29 12 29-5m-29 12 29-5" stroke="#292929" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M893 153l26-5" stroke="#8F8F8" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M647 220h31v14h-28zm180 0h30l-4 14h-26z" fill="#3B3B3B" stroke="#111111" stroke-width="2"/>
+
+    <!-- The front bezel, convex glass and terminal prompt. -->
+    <rect x="629" y="76" width="253" height="153" rx="15" fill="url(#cabinet)" stroke="#121212" stroke-width="3"/>
+    <rect x="635" y="82" width="241" height="141" rx="11" fill="none" stroke="#F1F1F1" stroke-opacity=".7"/>
+    <path d="M664 87q75-7 164 0q18 2 20 21q4 33 0 65q-2 18-20 20q-79 6-164 0q-20-2-22-20q-4-34 0-65q3-19 22-21Z" fill="#171717" stroke="#717171" stroke-width="1.5"/>
     <g clip-path="url(#screen)">
-      <rect x="652" y="87" width="196" height="119" fill="url(#scan)"/>
-      <path d="M652 176h196m-196-54h196m-154-35v119m55-119v119m55-119v119" fill="none" stroke="#AEA3CB" stroke-opacity=".15"/>
-      <path d="M676 151h30l11-17 13 32 18-42 14 27h62" fill="none" stroke="#BDE66F" stroke-opacity=".18" stroke-width="9" stroke-linecap="round"/>
-      <path d="M676 151h30l11-17 13 32 18-42 14 27h62" fill="none" stroke="#DDF98A" stroke-width="3" stroke-linecap="round"/>
-      <circle cx="824" cy="151" r="4" fill="#DDF98A"/>
-      <path d="M661 114q0-19 20-20h137" fill="none" stroke="#E4D9FE" stroke-opacity=".22" stroke-width="2" stroke-linecap="round"/>
+      <rect x="643" y="88" width="205" height="103" fill="url(#glass)"/>
+      <path d="M654 115q3-13 15-15q77-6 153 0" fill="none" stroke="#ADADAD" stroke-opacity=".36" stroke-width="1.5"/>
+      <path d="M711 122h10v8h9v8h9v10h-9v8h-9v8h-10v-9h9v-8h9v-8h-9v-8h-9Z" fill="#F5F5F5"/>
+      <rect x="749" y="154" width="29" height="10" fill="#F5F5F5"/>
+      <rect x="643" y="88" width="205" height="103" fill="url(#scans)"/>
     </g>
-    <rect x="864" y="82" width="48" height="128" rx="12" fill="#6451A0" stroke="#C4B6FA"/>
-    <circle cx="888" cy="112" r="14" fill="#372E4D" stroke="#D3C7FA" stroke-width="1.5"/>
-    <path d="m888 112 5-8" stroke="#F7F1ED" stroke-width="2" stroke-linecap="round"/>
-    <circle cx="888" cy="145" r="10" fill="#372E4D" stroke="#D3C7FA" stroke-width="1.5"/>
-    <path d="m888 145-5-3" stroke="#F7F1ED" stroke-width="2" stroke-linecap="round"/>
-    <path d="M877 168h22m-22 6h22m-22 6h22m-22 6h22" stroke="#342A4A" stroke-width="2" stroke-linecap="round"/>
-    <circle cx="888" cy="198" r="3" fill="#DDF98A"/>
+    <path d="M645 198h219" stroke="#888888"/>
+    <path d="M651 204h38m-38 4h38m-38 4h38m-38 4h38" stroke="#4D4D4D" stroke-width="1.7" stroke-linecap="round"/>
+    <g fill="#484848" stroke="#DDDDDD" stroke-width="1">
+      <rect x="753" y="205" width="13" height="7" rx="1.5"/>
+      <rect x="772" y="205" width="13" height="7" rx="1.5"/>
+      <rect x="791" y="205" width="13" height="7" rx="1.5"/>
+      <circle cx="827" cy="209" r="3"/>
+    </g>
+    <circle cx="852" cy="209" r="8.5" fill="#353535" stroke="#E5E5E5" stroke-width="1.5"/>
+    <path d="m852 209 4-4" stroke="#FAFAFA" stroke-width="1.5" stroke-linecap="round"/>
   </g>
 </svg>
