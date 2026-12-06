@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 320" width="1000" height="320" role="img" aria-labelledby="title">
-  <title id="title">Just some stuff I think of — Zeeshan’s sea lion selfie on a portable CRT</title>
+  <title id="title">I build things people use — Zeeshan’s sea lion selfie on a portable CRT</title>
   <defs>
     <linearGradient id="silver" x2="0" y2="1">
       <stop stop-color="#E4E4E4"/>
@@ -30,8 +30,8 @@
   <path d="M48 66h20" stroke="#F5F5F5" stroke-width="2"/>
   <text x="80" y="71" fill="#D0D0D0" font-family="monospace" font-size="15" font-weight="700" letter-spacing="2">ZEESHAN.IO</text>
   <text x="47" y="130" fill="#FAFAFA" font-family="Arial, Helvetica, sans-serif" font-size="61" font-weight="700" letter-spacing="-1.8">
-    <tspan x="47">just some</tspan>
-    <tspan x="47" dy="60">stuff i think of.</tspan>
+    <tspan x="47">i build things</tspan>
+    <tspan x="47" dy="60">people use.</tspan>
   </text>
 
   <g stroke-linejoin="round">
