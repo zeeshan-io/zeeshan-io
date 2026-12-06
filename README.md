@@ -1,6 +1,6 @@
-![Black-and-white portable TV showing Zeeshan’s selfie with a sea lion, beside “i build things people use.”](./assets/build-log.svg)
+![Zeeshan taking a selfie next to a sea lion in Florida](./assets/build-log.svg)
 
-*met a local. he was less excited about the selfie.*
+*met a local in florida. he was less excited about the selfie.*
 
 # Hey, I’m Zeeshan Ansari
 
@@ -8,6 +8,7 @@ I’m in my final year of computer engineering at **McMaster University** and a 
 
 - **AMD · 16 months** working on AI models, software, and data analysis.
 - **Nokia · 4 months** in hardware engineering.
+- **Ontario Summer Company** · Received funding through [Ontario’s Summer Company program](https://www.ontario.ca/page/start-summer-company-students) and built custom mobile apps and websites for local businesses.
 - **Startup work** in embedded systems at the chip level.
 
 [Find me on LinkedIn](https://ca.linkedin.com/in/zeeshan-za)
