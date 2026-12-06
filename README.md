@@ -12,8 +12,8 @@ I’m in my final year of computer engineering at **McMaster University** and a 
 
 ## Built and in use
 
-- **[Popapost](https://popapost.com/)** · Social media scheduling for nonprofits, starting with WhatsApp. I onboarded **2 nonprofits** that serve about **1,500 community members** between them. [Source code](https://github.com/zeeshan-io/popapost)
-- **[EasyCampus](https://easycampus.app/)** · School management software I sold to **2 private schools**, now used by about **600 students, staff, and parents**.
+- **[Popapost](https://popapost.com/)** · Social media scheduling for nonprofits, starting with WhatsApp. By the month after launch, I’d onboarded **2 nonprofits** that serve about **1,500 community members** between them. [Source code](https://github.com/zeeshan-io/popapost)
+- **[EasyCampus](https://easycampus.app/)** · School management software I sold to **2 private schools** within about **2 months** of launch. By then it was in use by about **600 students, staff, and parents**.
 
 ## On the workbench
 
