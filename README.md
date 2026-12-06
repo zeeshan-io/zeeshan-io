@@ -1,4 +1,4 @@
-![Black-and-white portable TV showing Zeeshan’s selfie with a sea lion, beside “just some stuff i think of.”](./assets/build-log.svg)
+![Black-and-white portable TV showing Zeeshan’s selfie with a sea lion, beside “i build things people use.”](./assets/build-log.svg)
 
 *met a local. he was less excited about the selfie.*
 
