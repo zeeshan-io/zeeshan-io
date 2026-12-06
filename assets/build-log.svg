@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" width="1000" height="280" role="img" aria-labelledby="title">
+  <title id="title">Just some stuff I think of</title>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#D9D1E3" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="case" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#A394F7"/>
+      <stop offset="1" stop-color="#7360C2"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#312B47"/>
+      <stop offset="1" stop-color="#211E2D"/>
+    </linearGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M0 0h4" stroke="#F2EAFD" stroke-opacity=".1"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect x="1" y="1" width="998" height="278" rx="21"/>
+    </clipPath>
+    <clipPath id="screen">
+      <rect x="652" y="87" width="196" height="119" rx="21"/>
+    </clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="998" height="278" rx="21" fill="#F7F1ED"/>
+  <g clip-path="url(#frame)">
+    <rect x="592" width="408" height="280" fill="#EAE1F2"/>
+    <rect x="592" width="408" height="280" fill="url(#grid)"/>
+    <path d="M592 0v280" stroke="#C9BED5"/>
+    <path d="M592 66h29l21-21h36m208 220h29l19-19h66" fill="none" stroke="#B6AAC9" stroke-width="1.5"/>
+    <g fill="#EAE1F2" stroke="#A795BF" stroke-width="1.5">
+      <circle cx="678" cy="45" r="4"/>
+      <circle cx="886" cy="265" r="4"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="998" height="278" rx="21" fill="none" stroke="#C9BED5" stroke-width="2"/>
+
+  <g transform="translate(53 45)">
+    <rect width="144" height="28" rx="14" fill="#DDF98A" stroke="#302742"/>
+    <circle cx="17" cy="14" r="4" fill="#302742"/>
+    <text x="30" y="19" fill="#302742" font-family="monospace" font-size="13" font-weight="700" letter-spacing="1.6">ZEESHAN.IO</text>
+  </g>
+  <text x="51" y="142" fill="#201A2D" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700" letter-spacing="-3">
+    <tspan x="51">just some stuff</tspan>
+    <tspan x="51" dy="67">i think of<tspan fill="#7454BF">.</tspan></tspan>
+  </text>
+  <g transform="translate(54 234)">
+    <path d="M0 0h31M37 0h12M55 0h6" fill="none" stroke="#7454BF" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <g stroke-linejoin="round">
+    <ellipse cx="790" cy="241" rx="161" ry="10" fill="#A899BF" opacity=".27"/>
+    <path d="m653 224-6 15h23l6-15m207 0 5 15h23l-7-15" fill="#372D4A" stroke="#282036" stroke-width="2"/>
+    <path d="m773 71-31-27m31 27 32-43" stroke="#352D48" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="742" cy="44" r="4.5" fill="#A394F7" stroke="#352D48" stroke-width="2"/>
+    <circle cx="805" cy="28" r="4.5" fill="#A394F7" stroke="#352D48" stroke-width="2"/>
+    <rect x="633" y="74" width="302" height="156" rx="24" fill="#3F3356" stroke="#282036" stroke-width="2.5"/>
+    <rect x="628" y="69" width="297" height="154" rx="23" fill="url(#case)" stroke="#282036" stroke-width="2.5"/>
+    <rect x="644" y="80" width="213" height="133" rx="27" fill="#2B243E" stroke="#C4B6FA" stroke-width="1.5"/>
+    <rect x="652" y="87" width="196" height="119" rx="21" fill="url(#glass)"/>
+    <g clip-path="url(#screen)">
+      <rect x="652" y="87" width="196" height="119" fill="url(#scan)"/>
+      <path d="M652 176h196m-196-54h196m-154-35v119m55-119v119m55-119v119" fill="none" stroke="#AEA3CB" stroke-opacity=".15"/>
+      <path d="M676 151h30l11-17 13 32 18-42 14 27h62" fill="none" stroke="#BDE66F" stroke-opacity=".18" stroke-width="9" stroke-linecap="round"/>
+      <path d="M676 151h30l11-17 13 32 18-42 14 27h62" fill="none" stroke="#DDF98A" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="824" cy="151" r="4" fill="#DDF98A"/>
+      <path d="M661 114q0-19 20-20h137" fill="none" stroke="#E4D9FE" stroke-opacity=".22" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <rect x="864" y="82" width="48" height="128" rx="12" fill="#6451A0" stroke="#C4B6FA"/>
+    <circle cx="888" cy="112" r="14" fill="#372E4D" stroke="#D3C7FA" stroke-width="1.5"/>
+    <path d="m888 112 5-8" stroke="#F7F1ED" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="888" cy="145" r="10" fill="#372E4D" stroke="#D3C7FA" stroke-width="1.5"/>
+    <path d="m888 145-5-3" stroke="#F7F1ED" stroke-width="2" stroke-linecap="round"/>
+    <path d="M877 168h22m-22 6h22m-22 6h22m-22 6h22" stroke="#342A4A" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="888" cy="198" r="3" fill="#DDF98A"/>
+  </g>
+</svg>
